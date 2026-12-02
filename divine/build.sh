@@ -1,5 +1,5 @@
 #!/bin/bash
-# Divine Kernel for Xiaomi 15 (dada) - GKI Image build
+# Divine Kernel for Xiaomi 15 (dada) - GKI Image build (BakaSU + SUSFS)
 # Usage: CLANG_DIR=/path/to/clang-r510928 divine/build.sh   (from the kernel source root)
 set -e
 SRC=$(cd "$(dirname "$0")/.." && pwd)
